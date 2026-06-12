@@ -1,0 +1,6 @@
+{
+  "name": "SocialPilot AI SaaS Platform",
+  "description": "High-converting premium SaaS platform for AI-powered social media growth, analytics, profile audits, and content automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
